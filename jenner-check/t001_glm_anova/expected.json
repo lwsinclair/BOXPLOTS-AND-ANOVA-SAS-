@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-12T18:10:00Z",
+  "_captured_run_id": "r_019ebd07452f71829bed78304a45e300",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ameshousing3 (20 rows, 11 columns).",
+    "NOTE: FORMAT $Heating_QC defined (5 ranges).",
+    "NOTE: PROC GLM data=ameshousing3",
+    "NOTE: PROC GLM ODS Graphics generated.",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

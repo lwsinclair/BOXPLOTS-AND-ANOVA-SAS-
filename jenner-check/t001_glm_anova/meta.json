@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_glm_anova",
+  "source_file": "Boxplot One-Way-Anova.sas",
+  "source_blob_sha": "49322d21e2d8d5a771bb788c368958501bba35ce",
+  "source_commit": "7eec47a17084f4759036719468980171e27e4ac0",
+  "tier": "real_data",
+  "notes": "One-way ANOVA from original script; stat1.ameshousing3 replaced with inline mock data (20 rows) preserving SalePrice, Heating_QC columns; FORMAT $Heating_QC preserved; PROC GLM with Levene test runs and produces ANOVA table + diagnostic plots"
+}

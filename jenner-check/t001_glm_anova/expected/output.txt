@@ -1,0 +1,26 @@
+                              The GLM Procedure                               
+                        Dependent Variable: saleprice                         
+
+Source            DF     Sum of Squares        Mean Square   F Value    Pr > F
+----------  --------  -----------------  -----------------  --------  --------
+heating_qc         3  43387647624.99997  14462549208.33332      5.10    0.0115
+Error             16  45378408750.00000   2836150546.87500                    
+
+Root MSE       53255.52128    R-Square            0.4888
+Adj R-Sq            0.3929
+
+        Means for Effect: Heating_QC         
+
+Level             Mean      Std Dev         N
+--------  ------------  -----------  --------
+Ex        237700.00000  85928.45862         5
+Fa        132000.00000      0.00000         1
+Gd        210325.00000  50868.19979         6
+TA        131300.00000  20374.14328         8
+
+Levene's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   3.5162    0.0395
+

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T18:10:00Z",
+  "_captured_run_id": "r_019ebd07d2b473b2968ad8c9f8f3e1dc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote ameshousing3 (20 rows, 11 columns).",
+    "NOTE: PROC SGPLOT data=ameshousing3",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
